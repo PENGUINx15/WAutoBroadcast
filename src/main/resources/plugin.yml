@@ -1,0 +1,8 @@
+name: WAutoBroadcast
+version: '${version}'
+main: me.penguinx13.wautobroadcast.WAutoBroadcast
+api-version: '1.19'
+commands:
+  wautobroadcast:
+    description: Main command for the WAutoBroadcast plugin
+    aliases: [autobroadcast]
